@@ -1,0 +1,5 @@
+# Pour les notebooks et le ré-entraînement en local (pas nécessaire sur Streamlit Cloud)
+-r requirements.txt
+matplotlib==3.11.2
+seaborn==0.13.2
+jupyter
